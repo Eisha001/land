@@ -1,0 +1,313 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:  "Poppins", sans-serif;
+}
+
+body{
+    background-color: #000000;
+    color: white;
+}
+
+main{
+    margin: auto;
+    width: 85%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.logo img{
+    width: 90px;
+    height: 90px;
+    margin-top: 20px;
+}
+
+.about{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin-top: 30px;
+}
+
+.about li{
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.aboutus{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutus h1{
+    font-size: 94px;
+    font-weight: 800;
+}
+
+.overview{
+    display: flex;
+    justify-content: space-between;
+    height: 30vh;
+}
+
+.overview p{
+    width: 450px;
+    color: #5c6469;
+    font-size: 14px;
+}
+
+.vision{
+    background-color: white;
+    height: 35vh;
+    color: black;
+    text-align: center;
+    padding: 60px 20px 40px 20px ;
+    margin-bottom: 60px;
+}
+
+.vision p {
+  font-size: 20px;
+  text-align: center;
+}
+
+.semi-circle {
+  width: 120px;
+  height: 60px;
+  border-radius: 0 0 100px 100px;
+  background-color: white;
+  margin: auto;
+}
+
+.review {
+  margin-top: 30px;
+  /* text-align: center; */
+}
+
+.where {
+  text-align: center;
+}
+
+.where h1 {
+  margin-bottom: 8px;
+}
+
+.project {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.released,
+.client,
+.asset {
+  text-align: center; width: 400px;
+}
+
+.released h1,
+.client h1,
+.asset h1 {
+  color: #5c6469;
+  font-size: 60px;
+  font-weight: 800;
+}
+
+.released p {
+  font-size: 14px;
+  width: 300px;
+}
+
+.client p {
+  width: 320px;
+  font-size: 14px;
+}
+
+.asset p,
+.card p {
+  font-size: 14px;
+}
+
+.team{
+    text-align: center;
+    
+
+}
+
+.team h1{
+    margin-top: 80px;
+}
+
+.team p{
+    font-size: 14px;
+        /* padding: 30px 0px 30px 0px; */
+      max-width: 800px;
+      margin: 0 auto;
+
+}
+
+.tick{
+    text-align: center;
+}
+
+.tick h1{
+      margin-top: 60px;
+}
+
+.tick p{
+    font-size: 14px;
+    max-width: 800px;
+      margin: 0 auto;
+
+}
+
+.big-card {
+  margin-top: 40px;
+}
+
+.cards-container {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+.card {
+  width: 250px;
+  height: 200px;
+  text-align: center;
+  padding: 10px;
+  flex: 1;
+}
+
+.card img{
+    width: 70px;
+}
+
+.card h1{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.card:hover{
+    background-color: rgba(30, 27, 27, 0.795);
+    border-radius: 10px;
+}
+
+.awards{
+    margin-top: 40px;
+}
+
+.recognitions h1{
+text-align: center;
+}
+
+.cards-contain{
+    display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.carding{
+     width: 250px;
+  height: 200px;
+  text-align: center;
+  padding: 10px;
+  flex: 1;
+}
+
+.carding img{
+    width: 70px;
+}
+
+.carding h1{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.success-section {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 4rem 2rem;
+}
+
+.success-text {
+  flex: 1;
+}
+
+.success-video {
+  flex: 2;
+}
+
+.success-video iframe {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.partners-section,
+.seen-on-section {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.partners-logos,
+.seen-on-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  margin-top: 2rem;
+}
+
+.partners-logos img,
+.seen-on-logos img {
+  height: 50px;
+  width: auto;
+  opacity: 0.6;  /* gives that faded grey look */
+  filter: grayscale(100%);
+}
+
+.partners-logos img {
+  height: 60px;  /* slightly larger since there are only 2 */
+}
+
+footer {
+  padding: 2rem;
+  color: white;
+}
+
+footer hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin-bottom: 2.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.footer-col h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.footer-col p,
+.footer-col a {
+  display: block;
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 1rem;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: white;
+}
